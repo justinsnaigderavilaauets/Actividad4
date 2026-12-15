@@ -1,14 +1,36 @@
-import { View, Text } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 
 export default function App() {
   return (
-    <View>
-      <View>
-        <Text>MI PERFIL</Text>
-        <Text>Nombre: Ana Pérez</Text>
-        <Text>Curso: Segundo BGU</Text>
-        <Text>Especialidad: Desarrollo de Software</Text>
-      </View>
+    <View style={styles.container}>
+      <Text>EDUAPP</Text>
+      <Text>Menú principal</Text>
+
+      <Button
+        title="Mis cursos"
+        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+      />
+      <Button
+        title="Tareas"
+        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+      />
+      <Button
+        title="Perfil"
+        onPress={() => Alert.alert('Perfil', 'Justin Avila - Desarrollo de Software')}
+      />
+
+      <StatusBar style="auto" />
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 10,
+  },
+});
