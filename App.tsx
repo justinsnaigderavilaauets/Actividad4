@@ -17,7 +17,13 @@ export default function App() {
       />
       <Button
         title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'Justin Avila - Desarrollo de Software')}
+        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+      />
+
+      <Text>Presiona el botón para recibir un saludo</Text>
+      <Button
+        title="SALUDAR"
+        onPress={() => Alert.alert('¡Hola!', 'Bienvenido a mi aplicación')}
       />
 
       <StatusBar style="auto" />
