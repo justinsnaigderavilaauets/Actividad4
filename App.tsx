@@ -4,6 +4,19 @@ import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
+      {/* Ejercicio 1: Pantalla de bienvenida */}
+      <Text>Bienvenidos a mi app</Text>
+      <Text>Estoy aprendiendo React Native</Text>
+
+      {/* Ejercicio 2: Tarjeta de presentación */}
+      <View style={styles.card}>
+        <Text>MI PERFIL</Text>
+        <Text>Nombre: Justin Avila</Text>
+        <Text>Curso: Primero de Bachillerato</Text>
+        <Text>Especialidad: Desarrollo de Software</Text>
+      </View>
+
+      {/* Ejercicio 4: Menú de EDUAPP */}
       <Text>EDUAPP</Text>
       <Text>Menú principal</Text>
 
@@ -20,6 +33,7 @@ export default function App() {
         onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
       />
 
+      {/* Ejercicio 3: Botón con una acción */}
       <Text>Presiona el botón para recibir un saludo</Text>
       <Button
         title="SALUDAR"
@@ -38,5 +52,9 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 10,
+  },
+  card: {
+    alignItems: 'center',
+    gap: 4,
   },
 });
